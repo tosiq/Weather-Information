@@ -1,0 +1,92 @@
+.pink-gr{background: transparent linear-gradient(90deg, #AA0672 0%, #6C0448 100%) 0% 0% ; position: relative; }
+
+
+.card-style-5 {background: none; border:3px solid #fff; border-top: none; min-height: 220px;
+     ;
+    border-radius: 0; color: #fff; font-size: 13px; margin-top: 80px;}
+.card-style-5 img{     position: absolute;
+    padding: 10px;
+    top: -60px;
+    left: 25px;
+}
+.card-body {padding:2rem 1rem !important;}
+
+
+.card-style-5 .btn{border:1px solid #fff; border-radius: 0;   font-size: 13px; color: #fff; position: absolute; bottom: 15px; left:15px; right: 15px;}
+.card-style-5:after {
+   content: "";
+    width: 60%;
+    right: 0;
+    /* margin: 1em auto 0; */
+    border-top: solid #fff 3px;
+    position: absolute;
+}
+.card-style-5::before{
+   content: "";
+    width: 5%;
+    left:0 ;
+    /* margin: 1em auto 0; */
+    border-top: solid #fff 3px;
+    position: absolute;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .pink-gr1{background: transparent linear-gradient(90deg, #AA0672 0%, #6C0448 100%) 0% 0% ; position: relative; }
+.pink-gr1::before{background-size: 100%; content: ""; 
+    position: absolute; right:0; bottom:0; height: 100%; width: 800px;}
+.card-style-51 {background: none; border:3px solid #fff; border-top: none; min-height: 220px;
+     ;
+    border-radius: 0; color: #fff; font-size: 13px; margin-top: 80px;}
+.card-style-51 img{     position: absolute;
+    padding: 10px;
+    top: -60px;
+    left: 25px;
+}
+.card-style-51 .btn{border:1px solid #fff; border-radius: 0;   font-size: 13px; color: #fff; position: absolute; bottom: 15px; left:15px; right: 15px;}
+.card-style-51:after {
+   content: "";
+    width: 60%;
+    right: 0;
+    /* margin: 1em auto 0; */
+    border-top: solid #fff 3px;
+    position: absolute;
+}
+.card-style-51::before{
+   content: "";
+    width: 5%;
+    left:0 ;
+    /* margin: 1em auto 0; */
+    border-top: solid #fff 3px;
+    position: absolute;
+}
+
+.fs-12{font-size: 12px;}
+
+.navbar-search-overlap {
+    position: absolute !important;
+    top: 0;
+    right: 0;
+    left: 0;
+    background-color: #fff;
+    padding: 15px;
+}
+.py-51 {
+    padding-bottom: 3rem!important;
+    padding-top: 3rem!important;
+}
+.mt-51 {
+    margin-top: 3rem!important;
+}
+
